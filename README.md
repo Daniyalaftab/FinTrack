@@ -1,7 +1,7 @@
 # 💸 FinTrack AI
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Community%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/cloud)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fintrack-ai-09.streamlit.app/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?logo=plotly&logoColor=white)](https://plotly.com/python/)
 
@@ -9,7 +9,9 @@
 
 FinTrack AI is a personal finance dashboard for managing income and expenses in INR. Import bank statements, compare spending against budgets, and explore forecasts and what-if scenarios from one workspace.
 
-**Try the demo** by choosing **Explore Demo** on the landing page. It comes with 24 completed months of fictional transactions and budgets. Each guest gets a separate, temporary workspace.
+**Live demo** · [fintrack-ai-09.streamlit.app](https://fintrack-ai-09.streamlit.app/)
+
+Choose **Explore Demo** to try 24 completed months of fictional transactions and budgets. Each guest gets a separate, temporary workspace.
 
 ![FinTrack AI dashboard showing cash flow and spending categories](docs/screenshots/overview.png)
 
